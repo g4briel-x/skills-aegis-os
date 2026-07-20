@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "sre",
+  "display_name": "SRE",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "04-devops",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de SRE pour garantir fiabilite, disponibilite, capacite, observabilite et reponse aux incidents. Utiliser cette compétence lorsque la demande concerne SLO, error budgets, incident response, capacity planning, runbooks, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "slo",
+    "error-budgets",
+    "incident-response",
+    "capacity-planning",
+    "runbooks",
+    "toil-reduction",
+    "reliability-engineering"
+  ],
+  "collaborates_with": [
+    "cto",
+    "devops",
+    "observability-engineer",
+    "senior-debugger",
+    "cloud-architect"
+  ],
+  "source": {
+    "legacy_path": "04-DevOps/sre.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

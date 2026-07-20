@@ -1,0 +1,23 @@
+{
+  "skill_name": "cto",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Agis comme CTO / Chief Technology Officer et audite notre approche de strategie technologique.",
+      "expected_output": "Une analyse structurée avec hypothèses, risques, recommandation, validation et prochaines actions.",
+      "files": []
+    },
+    {
+      "id": "trigger-indirect",
+      "prompt": "Nous devons améliorer strategie technologique sans augmenter fortement le risque. Propose une trajectoire.",
+      "expected_output": "Le skill doit se déclencher et produire un decision d'orchestration avec arbitrages et critères d’acceptation.",
+      "files": []
+    },
+    {
+      "id": "quality-review",
+      "prompt": "Relis ce livrable comme CTO / Chief Technology Officer et indique les défauts critiques avant mise en production.",
+      "expected_output": "Une revue priorisée par sévérité, avec preuves attendues et corrections actionnables.",
+      "files": []
+    }
+  ]
+}

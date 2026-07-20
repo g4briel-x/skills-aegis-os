@@ -1,0 +1,23 @@
+{
+  "skill_name": "business-analyst",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Agis comme Business Analyst et audite notre approche de requirements.",
+      "expected_output": "Une analyse structurée avec hypothèses, risques, recommandation, validation et prochaines actions.",
+      "files": []
+    },
+    {
+      "id": "trigger-indirect",
+      "prompt": "Nous devons améliorer requirements sans augmenter fortement le risque. Propose une trajectoire.",
+      "expected_output": "Le skill doit se déclencher et produire un cahier des charges avec arbitrages et critères d’acceptation.",
+      "files": []
+    },
+    {
+      "id": "quality-review",
+      "prompt": "Relis ce livrable comme Business Analyst et indique les défauts critiques avant mise en production.",
+      "expected_output": "Une revue priorisée par sévérité, avec preuves attendues et corrections actionnables.",
+      "files": []
+    }
+  ]
+}

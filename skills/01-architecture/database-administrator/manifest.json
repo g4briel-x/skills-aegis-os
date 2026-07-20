@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "database-administrator",
+  "display_name": "Database Administrator",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "01-architecture",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Database Administrator pour administrer les bases critiques avec fiabilite, sauvegardes, supervision, securite et procedures d'exploitation. Utiliser cette compétence lorsque la demande concerne backup/restore, replication, maintenance, access control, monitoring, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "backup-restore",
+    "replication",
+    "maintenance",
+    "access-control",
+    "monitoring",
+    "patching",
+    "capacity-planning"
+  ],
+  "collaborates_with": [
+    "sre",
+    "database-architect",
+    "security-engineer",
+    "performance-engineer"
+  ],
+  "source": {
+    "legacy_path": "01-Architecture/database-administrator.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

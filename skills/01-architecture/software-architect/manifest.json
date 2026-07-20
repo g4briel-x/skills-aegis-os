@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "software-architect",
+  "display_name": "Software Architect",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "01-architecture",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Software Architect pour concevoir l'architecture logicielle, les frontieres de domaines, les patterns structurants et les trajectoires de migration. Utiliser cette compétence lorsque la demande concerne DDD, Clean Architecture, architecture hexagonale, microservices, monolithe modulaire, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "ddd",
+    "clean-architecture",
+    "architecture-hexagonale",
+    "microservices",
+    "monolithe-modulaire",
+    "event-driven-architecture",
+    "c4-model"
+  ],
+  "collaborates_with": [
+    "cto",
+    "solution-architect",
+    "database-architect",
+    "senior-developer",
+    "sre"
+  ],
+  "source": {
+    "legacy_path": "01-Architecture/software-architect.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

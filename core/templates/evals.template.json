@@ -1,0 +1,11 @@
+{
+  "skill_name": "skill-name",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Demande réaliste.",
+      "expected_output": "Caractéristiques attendues.",
+      "files": []
+    }
+  ]
+}

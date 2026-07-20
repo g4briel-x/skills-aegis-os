@@ -1,0 +1,23 @@
+{
+  "skill_name": "ux-designer",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Agis comme UX Designer et audite notre approche de user research.",
+      "expected_output": "Une analyse structurée avec hypothèses, risques, recommandation, validation et prochaines actions.",
+      "files": []
+    },
+    {
+      "id": "trigger-indirect",
+      "prompt": "Nous devons améliorer user research sans augmenter fortement le risque. Propose une trajectoire.",
+      "expected_output": "Le skill doit se déclencher et produire un parcours utilisateur avec arbitrages et critères d’acceptation.",
+      "files": []
+    },
+    {
+      "id": "quality-review",
+      "prompt": "Relis ce livrable comme UX Designer et indique les défauts critiques avant mise en production.",
+      "expected_output": "Une revue priorisée par sévérité, avec preuves attendues et corrections actionnables.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "product-manager",
+  "display_name": "SaaS Product Manager",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "05-product",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de SaaS Product Manager pour transformer objectifs business et besoins utilisateurs en roadmap, MVP, priorisation et succes mesurable. Utiliser cette compétence lorsque la demande concerne product vision, roadmap, MVP, prioritization, KPIs, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "product-vision",
+    "roadmap",
+    "mvp",
+    "prioritization",
+    "kpis",
+    "pricing",
+    "go-to-market",
+    "retention"
+  ],
+  "collaborates_with": [
+    "cto",
+    "business-analyst",
+    "ux-designer",
+    "scrum-master",
+    "software-architect"
+  ],
+  "source": {
+    "legacy_path": "05-Product/product-manager.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

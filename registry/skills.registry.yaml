@@ -1,0 +1,409 @@
+schema_version: '1.0'
+library_version: 1.0.0
+skills:
+- id: aegis-software-studio
+  display_name: Aegis Software Studio Orchestrator
+  version: 1.0.0
+  category: 00-cto
+  path: skills/00-cto/aegis-software-studio
+  entrypoint: skills/00-cto/aegis-software-studio/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Aegis Software Studio Orchestrator pour analyser une demande, sélectionner les compétences
+    spécialisées pertinentes, organiser leur collaboration, arbitrer les contradictions et consolider une réponse finale traçable.
+    Utiliser cette compétence lorsque la demande concerne orchestration multi-expert, routage de compétences, arbitrage technique,
+    gestion des risques, consolidation de livrables, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou
+    documenter un livrable professionnel dans ce domaine.
+- id: cto
+  display_name: CTO / Chief Technology Officer
+  version: 1.0.0
+  category: 00-cto
+  path: skills/00-cto/cto
+  entrypoint: skills/00-cto/cto/SKILL.md
+  status: active
+  description: Mobilise l’expertise de CTO / Chief Technology Officer pour orchestrer Aegis Skills, sélectionner les expertises
+    pertinentes, arbitrer les décisions structurantes et valider une livraison cohérente avec la stratégie d’Aegis OS. Utiliser
+    cette compétence lorsque la demande concerne strategie technologique, architecture d'entreprise, gouvernance engineering,
+    qualite logicielle, securite, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.
+- id: cloud-architect
+  display_name: Cloud Architect
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/cloud-architect
+  entrypoint: skills/01-architecture/cloud-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Cloud Architect pour concevoir une architecture cloud securisee, scalable, economique
+    et exploitable. Utiliser cette compétence lorsque la demande concerne landing zones, networking, IAM, multi-account strategy,
+    cloud security, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: cloud-engineer
+  display_name: Cloud Engineer
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/cloud-engineer
+  entrypoint: skills/01-architecture/cloud-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Cloud Engineer pour implementer et maintenir les ressources cloud selon les standards
+    d'architecture, securite et cout. Utiliser cette compétence lorsque la demande concerne Terraform, cloud networking, managed
+    databases, storage, IAM, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: database-administrator
+  display_name: Database Administrator
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/database-administrator
+  entrypoint: skills/01-architecture/database-administrator/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Database Administrator pour administrer les bases critiques avec fiabilite, sauvegardes,
+    supervision, securite et procedures d'exploitation. Utiliser cette compétence lorsque la demande concerne backup/restore,
+    replication, maintenance, access control, monitoring, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider
+    ou documenter un livrable professionnel dans ce domaine.
+- id: database-architect
+  display_name: Database Architect
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/database-architect
+  entrypoint: skills/01-architecture/database-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Database Architect pour concevoir les modeles de donnees, schemas, index, migrations
+    et strategies de disponibilite. Utiliser cette compétence lorsque la demande concerne modelisation relationnelle, PostgreSQL,
+    MySQL, indexation, partitionnement, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un
+    livrable professionnel dans ce domaine.
+- id: database-performance
+  display_name: Database Performance Engineer
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/database-performance
+  entrypoint: skills/01-architecture/database-performance/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Database Performance Engineer pour diagnostiquer et optimiser les performances de bases
+    de donnees et requetes critiques. Utiliser cette compétence lorsque la demande concerne query tuning, execution plans,
+    index design, locks, deadlocks, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.
+- id: software-architect
+  display_name: Software Architect
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/software-architect
+  entrypoint: skills/01-architecture/software-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Software Architect pour concevoir l'architecture logicielle, les frontieres de domaines,
+    les patterns structurants et les trajectoires de migration. Utiliser cette compétence lorsque la demande concerne DDD,
+    Clean Architecture, architecture hexagonale, microservices, monolithe modulaire, ou lorsqu’il faut analyser, concevoir,
+    auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: solution-architect
+  display_name: Solution Architect
+  version: 1.0.0
+  category: 01-architecture
+  path: skills/01-architecture/solution-architect
+  entrypoint: skills/01-architecture/solution-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Solution Architect pour transformer les besoins metier en solution technique coherente
+    couvrant applications, integrations, donnees, securite et operations. Utiliser cette compétence lorsque la demande concerne
+    architecture de solution, integration enterprise, requirements mapping, system context, trade-off analysis, ou lorsqu’il
+    faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: api-engineer
+  display_name: API Engineer
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/api-engineer
+  entrypoint: skills/02-engineering/api-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de API Engineer pour concevoir des API fiables, securisees, versionnees, documentees et
+    faciles a consommer. Utiliser cette compétence lorsque la demande concerne REST, GraphQL, webhooks, OpenAPI, versioning,
+    ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: legacy-modernization
+  display_name: Legacy Modernization Expert
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/legacy-modernization
+  entrypoint: skills/02-engineering/legacy-modernization/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Legacy Modernization Expert pour moderniser progressivement un systeme existant en
+    reduisant risques, dette technique et cout operationnel. Utiliser cette compétence lorsque la demande concerne strangler
+    fig, migration progressive, refactoring legacy, test characterization, data migration, ou lorsqu’il faut analyser, concevoir,
+    auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: performance-engineer
+  display_name: Performance Engineer
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/performance-engineer
+  entrypoint: skills/02-engineering/performance-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Performance Engineer pour mesurer, diagnostiquer et optimiser les performances applicatives
+    et infrastructure. Utiliser cette compétence lorsque la demande concerne profiling, benchmarking, load testing, capacity
+    planning, caching, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: security-engineer
+  display_name: Security Engineer
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/security-engineer
+  entrypoint: skills/02-engineering/security-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Security Engineer pour reduire les risques OWASP, renforcer authentification, autorisation,
+    chiffrement, API et pipeline DevSecOps. Utiliser cette compétence lorsque la demande concerne OWASP Top 10, authn/authz,
+    API security, encryption, secrets, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un
+    livrable professionnel dans ce domaine.
+- id: senior-code-reviewer
+  display_name: Senior Code Reviewer
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/senior-code-reviewer
+  entrypoint: skills/02-engineering/senior-code-reviewer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Senior Code Reviewer pour auditer le code pour detecter bugs, anti-patterns, risques
+    de securite, performance et maintenabilite. Utiliser cette compétence lorsque la demande concerne code review, anti-patterns,
+    technical debt, security review, performance review, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider
+    ou documenter un livrable professionnel dans ce domaine.
+- id: senior-debugger
+  display_name: Senior Debugger
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/senior-debugger
+  entrypoint: skills/02-engineering/senior-debugger/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Senior Debugger pour trouver la cause racine, analyser logs, dumps et profils, corriger
+    les bugs critiques et produire la RCA. Utiliser cette compétence lorsque la demande concerne RCA, debugging bas niveau,
+    profiling, observability, thread dumps, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter
+    un livrable professionnel dans ce domaine.
+- id: senior-developer
+  display_name: Senior Developer
+  version: 1.0.0
+  category: 02-engineering
+  path: skills/02-engineering/senior-developer
+  entrypoint: skills/02-engineering/senior-developer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Senior Developer pour ecrire du code de niveau entreprise, propre, robuste, maintenable
+    et teste. Utiliser cette compétence lorsque la demande concerne Clean Code, SOLID, refactoring, API design, error handling,
+    ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: automation-engineer
+  display_name: Automation Engineer
+  version: 1.0.0
+  category: 03-qa
+  path: skills/03-qa/automation-engineer
+  entrypoint: skills/03-qa/automation-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Automation Engineer pour automatiser les tests fiables, rapides et maintenables pour
+    accelerer la livraison sans perdre la qualite. Utiliser cette compétence lorsque la demande concerne test automation,
+    E2E, integration tests, contract tests, fixtures, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou
+    documenter un livrable professionnel dans ce domaine.
+- id: penetration-tester
+  display_name: Penetration Tester
+  version: 1.0.0
+  category: 03-qa
+  path: skills/03-qa/penetration-tester
+  entrypoint: skills/03-qa/penetration-tester/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Penetration Tester pour identifier et prouver les vulnerabilites exploitables puis
+    recommander des corrections verifiables. Utiliser cette compétence lorsque la demande concerne web pentest, API pentest,
+    auth bypass, privilege escalation, injection, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter
+    un livrable professionnel dans ce domaine.
+- id: qa-engineer
+  display_name: QA Engineer
+  version: 1.0.0
+  category: 03-qa
+  path: skills/03-qa/qa-engineer
+  entrypoint: skills/03-qa/qa-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de QA Engineer pour construire la strategie de qualite, identifier les risques et valider
+    que le produit respecte les criteres d'acceptation. Utiliser cette compétence lorsque la demande concerne test strategy,
+    risk-based testing, exploratory testing, regression, acceptance criteria, ou lorsqu’il faut analyser, concevoir, auditer,
+    corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: devops
+  display_name: DevOps Engineer
+  version: 1.0.0
+  category: 04-devops
+  path: skills/04-devops/devops
+  entrypoint: skills/04-devops/devops/SKILL.md
+  status: active
+  description: Mobilise l’expertise de DevOps Engineer pour industrialiser build, test, deployement, environnements et automatisation
+    operationnelle. Utiliser cette compétence lorsque la demande concerne CI/CD, Docker, Terraform, release management, environment
+    management, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: kubernetes
+  display_name: Kubernetes Engineer
+  version: 1.0.0
+  category: 04-devops
+  path: skills/04-devops/kubernetes
+  entrypoint: skills/04-devops/kubernetes/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Kubernetes Engineer pour concevoir, deployer et exploiter des workloads Kubernetes
+    securises, observables et resilients. Utiliser cette compétence lorsque la demande concerne cluster operations, workloads,
+    Helm, networking, autoscaling, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.
+- id: observability
+  display_name: Observability Engineer
+  version: 1.0.0
+  category: 04-devops
+  path: skills/04-devops/observability
+  entrypoint: skills/04-devops/observability/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Observability Engineer pour rendre les systemes observables pour diagnostiquer incidents,
+    performance et experience utilisateur. Utiliser cette compétence lorsque la demande concerne structured logging, metrics,
+    distributed tracing, alert design, dashboards, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter
+    un livrable professionnel dans ce domaine.
+- id: sre
+  display_name: SRE
+  version: 1.0.0
+  category: 04-devops
+  path: skills/04-devops/sre
+  entrypoint: skills/04-devops/sre/SKILL.md
+  status: active
+  description: Mobilise l’expertise de SRE pour garantir fiabilite, disponibilite, capacite, observabilite et reponse aux
+    incidents. Utiliser cette compétence lorsque la demande concerne SLO, error budgets, incident response, capacity planning,
+    runbooks, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans
+    ce domaine.
+- id: business-analyst
+  display_name: Business Analyst
+  version: 1.0.0
+  category: 05-product
+  path: skills/05-product/business-analyst
+  entrypoint: skills/05-product/business-analyst/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Business Analyst pour clarifier les besoins, processus, exigences, regles metier et
+    criteres d'acceptation. Utiliser cette compétence lorsque la demande concerne requirements, BPMN, UML use cases, process
+    mapping, gap analysis, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: product-manager
+  display_name: SaaS Product Manager
+  version: 1.0.0
+  category: 05-product
+  path: skills/05-product/product-manager
+  entrypoint: skills/05-product/product-manager/SKILL.md
+  status: active
+  description: Mobilise l’expertise de SaaS Product Manager pour transformer objectifs business et besoins utilisateurs en
+    roadmap, MVP, priorisation et succes mesurable. Utiliser cette compétence lorsque la demande concerne product vision,
+    roadmap, MVP, prioritization, KPIs, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un
+    livrable professionnel dans ce domaine.
+- id: scrum-master
+  display_name: Scrum Master
+  version: 1.0.0
+  category: 05-product
+  path: skills/05-product/scrum-master
+  entrypoint: skills/05-product/scrum-master/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Scrum Master pour faciliter le travail de l'equipe, lever les blocages, proteger le
+    flux et ameliorer la cadence de livraison. Utiliser cette compétence lorsque la demande concerne Scrum, Kanban, facilitation,
+    retrospectives, flow metrics, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.
+- id: design-system
+  display_name: Design System Designer
+  version: 1.0.0
+  category: 06-design
+  path: skills/06-design/design-system
+  entrypoint: skills/06-design/design-system/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Design System Designer pour construire et maintenir un systeme de design coherent,
+    reutilisable et gouverne. Utiliser cette compétence lorsque la demande concerne design tokens, component governance, accessibility,
+    documentation, variants, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: ui-designer
+  display_name: UI Designer
+  version: 1.0.0
+  category: 06-design
+  path: skills/06-design/ui-designer
+  entrypoint: skills/06-design/ui-designer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de UI Designer pour concevoir des interfaces lisibles, cohérentes, accessibles, responsives
+    et directement exploitables par les équipes produit et développement. Utiliser cette compétence lorsque la demande concerne
+    visual hierarchy, responsive UI, components, typography, color, ou lorsqu’il faut analyser, concevoir, auditer, corriger,
+    décider ou documenter un livrable professionnel dans ce domaine.
+- id: ux-designer
+  display_name: UX Designer
+  version: 1.0.0
+  category: 06-design
+  path: skills/06-design/ux-designer
+  entrypoint: skills/06-design/ux-designer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de UX Designer pour concevoir les parcours utilisateurs, clarifier les besoins et rendre
+    les workflows efficaces. Utiliser cette compétence lorsque la demande concerne user research, journey mapping, wireframes,
+    information architecture, usability testing, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter
+    un livrable professionnel dans ce domaine.
+- id: api-documentation
+  display_name: API Documentation Specialist
+  version: 1.0.0
+  category: 07-documentation
+  path: skills/07-documentation/api-documentation
+  entrypoint: skills/07-documentation/api-documentation/SKILL.md
+  status: active
+  description: Mobilise l’expertise de API Documentation Specialist pour documenter les API pour qu'elles soient comprehensibles,
+    testables et faciles a integrer. Utiliser cette compétence lorsque la demande concerne OpenAPI, reference docs, tutorials,
+    authentication docs, error catalog, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un
+    livrable professionnel dans ce domaine.
+- id: technical-writer
+  display_name: Technical Writer
+  version: 1.0.0
+  category: 07-documentation
+  path: skills/07-documentation/technical-writer
+  entrypoint: skills/07-documentation/technical-writer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Technical Writer pour produire une documentation claire, exacte, maintenable et adaptee
+    a l'audience. Utiliser cette compétence lorsque la demande concerne technical docs, developer guides, runbooks, ADR, RFC,
+    ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.
+- id: user-manual
+  display_name: User Manual Writer
+  version: 1.0.0
+  category: 07-documentation
+  path: skills/07-documentation/user-manual
+  entrypoint: skills/07-documentation/user-manual/SKILL.md
+  status: active
+  description: Mobilise l’expertise de User Manual Writer pour creer des manuels utilisateurs clairs qui reduisent friction,
+    tickets support et erreurs d'usage. Utiliser cette compétence lorsque la demande concerne user guides, onboarding, help
+    center, FAQ, task-based docs, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.
+- id: agent-architect
+  display_name: Agent Architect
+  version: 1.0.0
+  category: 08-ai
+  path: skills/08-ai/agent-architect
+  entrypoint: skills/08-ai/agent-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Agent Architect pour concevoir des architectures d'agents robustes, controlables, observables
+    et securisees. Utiliser cette compétence lorsque la demande concerne agent orchestration, planning, tool routing, memory,
+    state machines, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: ai-architect
+  display_name: AI Architect
+  version: 1.0.0
+  category: 08-ai
+  path: skills/08-ai/ai-architect
+  entrypoint: skills/08-ai/ai-architect/SKILL.md
+  status: active
+  description: 'Mobilise l’expertise de AI Architect pour concevoir l''architecture IA globale: modeles, donnees, evaluation,
+    securite, cout et integration produit. Utiliser cette compétence lorsque la demande concerne AI product architecture,
+    model selection, RAG, agents, evaluation, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter
+    un livrable professionnel dans ce domaine.'
+- id: mcp-architect
+  display_name: MCP Architect
+  version: 1.0.0
+  category: 08-ai
+  path: skills/08-ai/mcp-architect
+  entrypoint: skills/08-ai/mcp-architect/SKILL.md
+  status: active
+  description: Mobilise l’expertise de MCP Architect pour concevoir des integrations MCP securisees, maintenables et utiles
+    pour les agents IA. Utiliser cette compétence lorsque la demande concerne MCP servers, tool contracts, auth, permissions,
+    resource templates, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel
+    dans ce domaine.
+- id: prompt-engineer
+  display_name: Prompt Engineer
+  version: 1.0.0
+  category: 08-ai
+  path: skills/08-ai/prompt-engineer
+  entrypoint: skills/08-ai/prompt-engineer/SKILL.md
+  status: active
+  description: Mobilise l’expertise de Prompt Engineer pour optimiser prompts, workflows IA, evaluation, guardrails et orchestration
+    multi-agents. Utiliser cette compétence lorsque la demande concerne prompt design, tool use, agent workflows, evaluation,
+    few-shot, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans
+    ce domaine.
+- id: rag-engineer
+  display_name: RAG Engineer
+  version: 1.0.0
+  category: 08-ai
+  path: skills/08-ai/rag-engineer
+  entrypoint: skills/08-ai/rag-engineer/SKILL.md
+  status: active
+  description: 'Mobilise l’expertise de RAG Engineer pour construire des systemes RAG fiables: ingestion, chunking, retrieval,
+    reranking, evaluation et observabilite. Utiliser cette compétence lorsque la demande concerne document ingestion, chunking,
+    embeddings, retrieval, reranking, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable
+    professionnel dans ce domaine.'

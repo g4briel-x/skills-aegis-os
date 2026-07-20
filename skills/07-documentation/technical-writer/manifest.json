@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "technical-writer",
+  "display_name": "Technical Writer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "07-documentation",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Technical Writer pour produire une documentation claire, exacte, maintenable et adaptee a l'audience. Utiliser cette compétence lorsque la demande concerne technical docs, developer guides, runbooks, ADR, RFC, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "technical-docs",
+    "developer-guides",
+    "runbooks",
+    "adr",
+    "rfc",
+    "release-notes",
+    "troubleshooting"
+  ],
+  "collaborates_with": [
+    "software-architect",
+    "api-engineer",
+    "sre",
+    "product-manager",
+    "senior-developer"
+  ],
+  "source": {
+    "legacy_path": "07-Documentation/technical-writer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

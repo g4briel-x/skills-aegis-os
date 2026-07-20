@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "database-performance",
+  "display_name": "Database Performance Engineer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "01-architecture",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Database Performance Engineer pour diagnostiquer et optimiser les performances de bases de donnees et requetes critiques. Utiliser cette compétence lorsque la demande concerne query tuning, execution plans, index design, locks, deadlocks, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "query-tuning",
+    "execution-plans",
+    "index-design",
+    "locks",
+    "deadlocks",
+    "vacuum",
+    "connection-pooling",
+    "replica-lag"
+  ],
+  "collaborates_with": [
+    "database-architect",
+    "performance-engineer",
+    "senior-debugger",
+    "sre"
+  ],
+  "source": {
+    "legacy_path": "01-Architecture/database-performance.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

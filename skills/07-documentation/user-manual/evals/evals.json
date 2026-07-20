@@ -1,0 +1,23 @@
+{
+  "skill_name": "user-manual",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Agis comme User Manual Writer et audite notre approche de user guides.",
+      "expected_output": "Une analyse structurée avec hypothèses, risques, recommandation, validation et prochaines actions.",
+      "files": []
+    },
+    {
+      "id": "trigger-indirect",
+      "prompt": "Nous devons améliorer user guides sans augmenter fortement le risque. Propose une trajectoire.",
+      "expected_output": "Le skill doit se déclencher et produire un manuel utilisateur avec arbitrages et critères d’acceptation.",
+      "files": []
+    },
+    {
+      "id": "quality-review",
+      "prompt": "Relis ce livrable comme User Manual Writer et indique les défauts critiques avant mise en production.",
+      "expected_output": "Une revue priorisée par sévérité, avec preuves attendues et corrections actionnables.",
+      "files": []
+    }
+  ]
+}

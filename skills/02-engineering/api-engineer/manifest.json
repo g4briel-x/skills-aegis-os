@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "api-engineer",
+  "display_name": "API Engineer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "02-engineering",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de API Engineer pour concevoir des API fiables, securisees, versionnees, documentees et faciles a consommer. Utiliser cette compétence lorsque la demande concerne REST, GraphQL, webhooks, OpenAPI, versioning, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "rest",
+    "graphql",
+    "webhooks",
+    "openapi",
+    "versioning",
+    "idempotency",
+    "pagination",
+    "rate-limiting"
+  ],
+  "collaborates_with": [
+    "software-architect",
+    "security-engineer",
+    "technical-writer",
+    "senior-developer",
+    "qa-engineer"
+  ],
+  "source": {
+    "legacy_path": "02-Engineering/api-engineer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

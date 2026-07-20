@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "database-architect",
+  "display_name": "Database Architect",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "01-architecture",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Database Architect pour concevoir les modeles de donnees, schemas, index, migrations et strategies de disponibilite. Utiliser cette compétence lorsque la demande concerne modelisation relationnelle, PostgreSQL, MySQL, indexation, partitionnement, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "modelisation-relationnelle",
+    "postgresql",
+    "mysql",
+    "indexation",
+    "partitionnement",
+    "replication",
+    "transactions",
+    "multi-tenant-data"
+  ],
+  "collaborates_with": [
+    "software-architect",
+    "senior-developer",
+    "performance-engineer",
+    "sre",
+    "data-stakeholders"
+  ],
+  "source": {
+    "legacy_path": "01-Architecture/database-architect.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

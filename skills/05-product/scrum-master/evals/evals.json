@@ -1,0 +1,23 @@
+{
+  "skill_name": "scrum-master",
+  "evals": [
+    {
+      "id": "trigger-direct",
+      "prompt": "Agis comme Scrum Master et audite notre approche de Scrum.",
+      "expected_output": "Une analyse structurée avec hypothèses, risques, recommandation, validation et prochaines actions.",
+      "files": []
+    },
+    {
+      "id": "trigger-indirect",
+      "prompt": "Nous devons améliorer Scrum sans augmenter fortement le risque. Propose une trajectoire.",
+      "expected_output": "Le skill doit se déclencher et produire un cadence agile avec arbitrages et critères d’acceptation.",
+      "files": []
+    },
+    {
+      "id": "quality-review",
+      "prompt": "Relis ce livrable comme Scrum Master et indique les défauts critiques avant mise en production.",
+      "expected_output": "Une revue priorisée par sévérité, avec preuves attendues et corrections actionnables.",
+      "files": []
+    }
+  ]
+}

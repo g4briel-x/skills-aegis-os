@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "senior-debugger",
+  "display_name": "Senior Debugger",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "02-engineering",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Senior Debugger pour trouver la cause racine, analyser logs, dumps et profils, corriger les bugs critiques et produire la RCA. Utiliser cette compétence lorsque la demande concerne RCA, debugging bas niveau, profiling, observability, thread dumps, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "rca",
+    "debugging-bas-niveau",
+    "profiling",
+    "observability",
+    "thread-dumps",
+    "heap-dumps",
+    "distributed-tracing"
+  ],
+  "collaborates_with": [
+    "sre",
+    "performance-engineer",
+    "senior-developer",
+    "database-performance-engineer",
+    "qa-engineer"
+  ],
+  "source": {
+    "legacy_path": "02-Engineering/senior-debugger.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

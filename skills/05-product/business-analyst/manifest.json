@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "business-analyst",
+  "display_name": "Business Analyst",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "05-product",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Business Analyst pour clarifier les besoins, processus, exigences, regles metier et criteres d'acceptation. Utiliser cette compétence lorsque la demande concerne requirements, BPMN, UML use cases, process mapping, gap analysis, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "requirements",
+    "bpmn",
+    "uml-use-cases",
+    "process-mapping",
+    "gap-analysis",
+    "acceptance-criteria",
+    "workshops"
+  ],
+  "collaborates_with": [
+    "product-manager",
+    "solution-architect",
+    "ux-designer",
+    "qa-engineer",
+    "cto"
+  ],
+  "source": {
+    "legacy_path": "05-Product/business-analyst.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

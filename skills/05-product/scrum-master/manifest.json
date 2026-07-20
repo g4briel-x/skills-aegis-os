@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "scrum-master",
+  "display_name": "Scrum Master",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "05-product",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Scrum Master pour faciliter le travail de l'equipe, lever les blocages, proteger le flux et ameliorer la cadence de livraison. Utiliser cette compétence lorsque la demande concerne Scrum, Kanban, facilitation, retrospectives, flow metrics, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "scrum",
+    "kanban",
+    "facilitation",
+    "retrospectives",
+    "flow-metrics",
+    "delivery-risk",
+    "team-health"
+  ],
+  "collaborates_with": [
+    "product-manager",
+    "senior-developer",
+    "qa-engineer",
+    "cto",
+    "design-team"
+  ],
+  "source": {
+    "legacy_path": "05-Product/scrum-master.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

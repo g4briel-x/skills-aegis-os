@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "rag-engineer",
+  "display_name": "RAG Engineer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "08-ai",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de RAG Engineer pour construire des systemes RAG fiables: ingestion, chunking, retrieval, reranking, evaluation et observabilite. Utiliser cette compétence lorsque la demande concerne document ingestion, chunking, embeddings, retrieval, reranking, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "document-ingestion",
+    "chunking",
+    "embeddings",
+    "retrieval",
+    "reranking",
+    "grounding",
+    "rag-evaluation"
+  ],
+  "collaborates_with": [
+    "ai-architect",
+    "prompt-engineer",
+    "data-stakeholders",
+    "security-engineer"
+  ],
+  "source": {
+    "legacy_path": "08-AI/rag-engineer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

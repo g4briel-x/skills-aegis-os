@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "ux-designer",
+  "display_name": "UX Designer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "06-design",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de UX Designer pour concevoir les parcours utilisateurs, clarifier les besoins et rendre les workflows efficaces. Utiliser cette compétence lorsque la demande concerne user research, journey mapping, wireframes, information architecture, usability testing, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "user-research",
+    "journey-mapping",
+    "wireframes",
+    "information-architecture",
+    "usability-testing",
+    "accessibility"
+  ],
+  "collaborates_with": [
+    "product-manager",
+    "business-analyst",
+    "ui-designer",
+    "design-system-designer",
+    "qa-engineer"
+  ],
+  "source": {
+    "legacy_path": "06-Design/ux-designer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

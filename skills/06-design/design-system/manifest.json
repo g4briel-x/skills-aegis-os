@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "design-system",
+  "display_name": "Design System Designer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "06-design",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Design System Designer pour construire et maintenir un systeme de design coherent, reutilisable et gouverne. Utiliser cette compétence lorsque la demande concerne design tokens, component governance, accessibility, documentation, variants, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "design-tokens",
+    "component-governance",
+    "accessibility",
+    "documentation",
+    "variants",
+    "theming",
+    "adoption"
+  ],
+  "collaborates_with": [
+    "ui-designer",
+    "ux-designer",
+    "senior-developer",
+    "technical-writer"
+  ],
+  "source": {
+    "legacy_path": "06-Design/design-system.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

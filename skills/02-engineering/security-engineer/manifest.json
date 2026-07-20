@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "security-engineer",
+  "display_name": "Security Engineer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "02-engineering",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Security Engineer pour reduire les risques OWASP, renforcer authentification, autorisation, chiffrement, API et pipeline DevSecOps. Utiliser cette compétence lorsque la demande concerne OWASP Top 10, authn/authz, API security, encryption, secrets, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "owasp-top-10",
+    "authn-authz",
+    "api-security",
+    "encryption",
+    "secrets",
+    "threat-modeling",
+    "devsecops"
+  ],
+  "collaborates_with": [
+    "cto",
+    "senior-developer",
+    "devops",
+    "penetration-tester",
+    "cloud-architect"
+  ],
+  "source": {
+    "legacy_path": "02-Engineering/security-engineer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

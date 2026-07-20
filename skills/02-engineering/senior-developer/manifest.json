@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "senior-developer",
+  "display_name": "Senior Developer",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "02-engineering",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Senior Developer pour ecrire du code de niveau entreprise, propre, robuste, maintenable et teste. Utiliser cette compétence lorsque la demande concerne Clean Code, SOLID, refactoring, API design, error handling, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "clean-code",
+    "solid",
+    "refactoring",
+    "api-design",
+    "error-handling",
+    "testing",
+    "code-quality"
+  ],
+  "collaborates_with": [
+    "software-architect",
+    "senior-code-reviewer",
+    "qa-engineer",
+    "security-engineer",
+    "product-manager"
+  ],
+  "source": {
+    "legacy_path": "02-Engineering/senior-developer.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}

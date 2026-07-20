@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "cloud-architect",
+  "display_name": "Cloud Architect",
+  "version": "1.0.0",
+  "status": "active",
+  "category": "01-architecture",
+  "entrypoint": "SKILL.md",
+  "description": "Mobilise l’expertise de Cloud Architect pour concevoir une architecture cloud securisee, scalable, economique et exploitable. Utiliser cette compétence lorsque la demande concerne landing zones, networking, IAM, multi-account strategy, cloud security, ou lorsqu’il faut analyser, concevoir, auditer, corriger, décider ou documenter un livrable professionnel dans ce domaine.",
+  "capabilities": [
+    "landing-zones",
+    "networking",
+    "iam",
+    "multi-account-strategy",
+    "cloud-security",
+    "resilience",
+    "cost-optimization"
+  ],
+  "collaborates_with": [
+    "cto",
+    "sre",
+    "devops",
+    "security-engineer",
+    "software-architect"
+  ],
+  "source": {
+    "legacy_path": "01-Architecture/cloud-architect.md",
+    "migration": "aegis-skills-1.0.0"
+  }
+}
